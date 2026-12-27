@@ -1,0 +1,1 @@
+"""PDF ingestion, indexing, and semantic retrieval."""

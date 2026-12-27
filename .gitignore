@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Generated ML artifacts
+models/*
+!models/README.md
+
+# Generated vector database
+backend/storage/vector_index/*
+!backend/storage/vector_index/README.md
+
+# Local databases
+backend/storage/auth.sqlite3*
+backend/storage/claims.sqlite3*
+
+# Logs
+*.log
+
+# IDE and local files
+.vscode/
+.idea/
+.DS_Store

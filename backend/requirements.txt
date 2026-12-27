@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+pandas
+numpy
+scikit-learn
+joblib
+pypdf
+sentence-transformers
+faiss-cpu
+groq
+requests
